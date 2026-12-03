@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/anushika2703/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/anushika2703/Leetcode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0268-missing-number](https://github.com/anushika2703/Leetcode-Solutions/tree/master/0268-missing-number) |
 ## Counting Sort
 |  |
